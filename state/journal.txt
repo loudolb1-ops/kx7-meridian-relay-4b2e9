@@ -1,4 +1,3 @@
-2026-11-12 19:32:11  FACEBOOK best best-7707238850682293536 → https://www.facebook.com/reel/1112665821581982/ (published) [couverture ok]
 2026-11-12 19:34:33  Planning Insta : 16 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-12 20:31:02  AXIOM acquisition/_robot Insta (ne pas toucher)/spouf_sources.json illisible : 401 Client Error: Unauthorized for url: https://my.microsoftpersonalcontent.com/personal/d9d2f2b3a0d14134/_layouts/15/download.aspx?UniqueId=2b5c2a67-1c77-48de-a8eb-46fad1bad953&Translate=false&tempauth=v1e.eyJzaXRlaWQiOiJlZmEyNDk3ZC0yNmM2LTRiNzMtOTA1OC1mNzA5MTYxNzhjZDciLCJhcHBfZGlzcGxheW5hbWUiOiJyY2xvbmUiLCJhcHBpZCI6ImIxNTY2NWQ5LWVkYTYtNDA5Mi04NTM5LTBlZWMzNzZhZmQ1OSIsImF1ZCI6IjAwMDAwMDAzLTAwMDAtMGZmMS1jZTAwLTAwMDAwMDAwMDAwMC9teS5taWNyb3NvZnRwZXJzb25hbGNvbnRlbnQuY29tQDkxODgwNDBkLTZjNjctNGM1Yi1iMTEyLTM2YTMwNGI2NmRhZCIsImV4cCI6IjE3OTQ1MTU0NDkifQ.t3mw8Sp9oEz_vRisHTgAWQMXk_STbBsGVcf2QS4VUlGkjsmaOctGddw26-QnoHGtTOWr0ygkUPHsUeNU6ayPUjyYngvjfvkq428a0DluHvJHin_WHCgtSfDr1E51Wm9qcZynO_s0QGCpHB8gIOs_pER7K1_Y82ZqhN-6t9AAtCnOoUlOvtJOSNzP89hfKzD7vIxZnozQzFbDSj8fSANawGCaeHvQv_3q1cKBNghg9ckiQ2IUvlE8IsDIKsUkEl2YpXyL3xztDBmwl9X7IOzXo1GK47QzxjkVHIobhXaGKObrSWg5uoNJtD5JaIGuWyBlHnLH7s4FSwWhP5beQAnp09lR3-G4klSYvE2-Ab1tmZ2gO_SSuPCCt4CvcvzBatUJmc7Rd9wLwz4VRBwHYiZO5x8w0NkZ_dLHjEQ-62IpTLCJP-swc18LdHVldEh2ilumwRu0mr8vcAi0P6quZBgIPqzwCB6gDf5q7C_Er37GYFpoBkiy-6ROElZYBc8Vjib-.gQv6eulER0PRZJjC_4Lmg8Ty_3tTe2fEQO10DSjx9z0&ApiVersion=2.0
 2026-11-12 20:31:06  ÉCHEC Instagram spouf sp-D9D2F2B3A0D14134!sbe2da57658eb44e2a9c5374e76331414 (3/3) : pas une vidéo (diaporama photo ?)
@@ -798,3 +797,4 @@
 2026-11-29 12:32:23  couverture best-7713485185949502753 : couverture TikTok
 2026-11-29 12:33:06  FACEBOOK best best-7713485185949502753 → https://www.facebook.com/reel/1183817643987886/ (published) [couverture ok]
 2026-11-29 12:35:49  Planning Insta : 5 créneau(x) prévu(s) sur 56 (7 jours)
+2026-11-29 13:57:28  Planning Insta : 5 créneau(x) prévu(s) sur 56 (7 jours)

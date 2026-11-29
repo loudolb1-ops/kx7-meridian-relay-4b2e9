@@ -1,12 +1,6 @@
 {
- "made": "2026-11-29 06:46:26",
+ "made": "2026-11-29 08:06:37",
  "slots": {
-  "2026-11-29 08:00": {
-   "kind": "quiz",
-   "cat": "quiz",
-   "key": "20261127-v2-03-centime-double",
-   "title": "20261127-v2-03-centime-double"
-  },
   "2026-11-29 10:30": {
    "kind": "spouf",
    "cat": "theo",

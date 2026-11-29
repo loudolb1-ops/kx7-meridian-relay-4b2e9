@@ -1,8 +1,3 @@
-2026-11-12 15:34:19  FACEBOOK best best-7707176949554138400 → https://www.facebook.com/reel/1025693687219545/ (published) [couverture ok]
-2026-11-12 15:36:56  Planning Insta : 17 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-12 17:30:56  ÉCHEC Instagram spouf sp-D9D2F2B3A0D14134!sbe2da57658eb44e2a9c5374e76331414 (1/3) : pas une vidéo (diaporama photo ?)
-2026-11-12 17:30:57  ÉCHEC Instagram spouf sp-D9D2F2B3A0D14134!sbe2da57658eb44e2a9c5374e76331414 (2/3) : pas une vidéo (diaporama photo ?)
-2026-11-12 17:31:16  couverture 20261110-0092-niveau-combinatoire : quiz
 2026-11-12 17:33:08  PUBLIÉE Instagram quiz 20261110-0092-niveau-combinatoire → https://www.instagram.com/reel/DfpfcNdkp1F/ [couverture ok]
 2026-11-12 17:33:13  couverture best-7707270017691258145 : couverture TikTok
 2026-11-12 17:33:44  FACEBOOK best best-7707270017691258145 → https://www.facebook.com/reel/1126975323312407/ (published) [couverture ok]
@@ -798,3 +793,8 @@
 2026-11-29 08:03:50  FACEBOOK best best-7713299950280527143 → https://www.facebook.com/reel/893259737182947/ (published) [couverture ok]
 2026-11-29 08:06:38  Planning Insta : 7 créneau(x) prévu(s) sur 56 (7 jours)
 2026-11-29 09:52:06  Planning Insta : 7 créneau(x) prévu(s) sur 56 (7 jours)
+2026-11-29 10:31:37  couverture sp-D9D2F2B3A0D14134!s1b5dba954eb44131a0683ed23cea092e : 42 - Le casse-tête impossible des 3 maisons (Descartes et Louis XIV) - miniature.png
+2026-11-29 10:32:41  PUBLIÉE Instagram spouf sp-D9D2F2B3A0D14134!s1b5dba954eb44131a0683ed23cea092e → https://www.instagram.com/reel/DgUg7ElRXKV/ [couverture ok]
+2026-11-29 10:32:45  couverture best-7713269105138126119 : couverture TikTok
+2026-11-29 10:33:17  FACEBOOK best best-7713269105138126119 → https://www.facebook.com/reel/1629720098358556/ (published) [couverture ok]
+2026-11-29 10:35:35  Planning Insta : 6 créneau(x) prévu(s) sur 56 (7 jours)

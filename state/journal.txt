@@ -1,4 +1,3 @@
-2026-11-12 15:33:50  couverture best-7707176949554138400 : couverture TikTok
 2026-11-12 15:34:19  FACEBOOK best best-7707176949554138400 → https://www.facebook.com/reel/1025693687219545/ (published) [couverture ok]
 2026-11-12 15:36:56  Planning Insta : 17 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-12 17:30:56  ÉCHEC Instagram spouf sp-D9D2F2B3A0D14134!sbe2da57658eb44e2a9c5374e76331414 (1/3) : pas une vidéo (diaporama photo ?)
@@ -798,3 +797,4 @@
 2026-11-29 08:02:56  couverture best-7713299950280527143 : couverture TikTok
 2026-11-29 08:03:50  FACEBOOK best best-7713299950280527143 → https://www.facebook.com/reel/893259737182947/ (published) [couverture ok]
 2026-11-29 08:06:38  Planning Insta : 7 créneau(x) prévu(s) sur 56 (7 jours)
+2026-11-29 09:52:06  Planning Insta : 7 créneau(x) prévu(s) sur 56 (7 jours)

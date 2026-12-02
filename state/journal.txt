@@ -1,6 +1,3 @@
-2026-11-15 19:33:43  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-15 20:30:50  Instagram : rien à publier (ni repost ni quiz)
-2026-11-15 20:30:54  couverture best-7708475744250236192 : couverture TikTok
 2026-11-15 20:31:57  FACEBOOK best best-7708475744250236192 → https://www.facebook.com/reel/1466162154850184/ (published) [couverture ok]
 2026-11-15 22:30:46  Instagram : rien à publier (ni repost ni quiz)
 2026-11-15 22:31:36  couverture best-7708475830015380769 : couverture TikTok
@@ -798,3 +795,6 @@
 2026-12-02 17:35:57  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-12-02 18:05:58  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-12-02 18:09:34  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
+2026-12-02 19:30:54  Instagram : rien à publier (ni repost ni quiz)
+2026-12-02 19:30:58  couverture best-7714366810908331297 : couverture TikTok
+2026-12-02 19:31:31  FACEBOOK best best-7714366810908331297 → https://www.facebook.com/reel/1705617037579442/ (published) [couverture ok]

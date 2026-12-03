@@ -1,8 +1,3 @@
-2026-11-17 08:00:50  couverture best-7708723214687440161 : couverture TikTok
-2026-11-17 08:01:26  FACEBOOK best best-7708723214687440161 → https://www.facebook.com/reel/1849616589715146/ (published) [couverture ok]
-2026-11-17 10:31:21  couverture best-7708801209406065952 : aucune
-2026-11-17 10:31:51  FACEBOOK best best-7708801209406065952 → https://www.facebook.com/reel/1467360182257070/ (published)
-2026-11-17 10:34:24  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-17 12:31:11  Instagram : rien à publier (ni repost ni quiz)
 2026-11-17 12:31:20  couverture best-7708847194698239264 : couverture TikTok
 2026-11-17 12:32:03  FACEBOOK best best-7708847194698239264 → https://www.facebook.com/reel/4111293445839664/ (published) [couverture ok]
@@ -798,3 +793,8 @@
 2026-12-03 17:32:34  FACEBOOK best best-7715031659636215073 → https://www.facebook.com/reel/1643859367755863/ (published) [couverture ok]
 2026-12-03 18:28:56  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-12-03 18:43:30  Planning Insta : 1 créneau(x) prévu(s) sur 56 (7 jours)
+2026-12-03 19:31:26  couverture sp-D9D2F2B3A0D14134!s672b1adbeb2948f79626b38c7124bdda : 133 - Les logarithmes en trois lettres (Pascal et Louis XIV) - miniature.png
+2026-12-03 19:33:05  PUBLIÉE Instagram spouf sp-D9D2F2B3A0D14134!s672b1adbeb2948f79626b38c7124bdda → https://www.instagram.com/reel/Dgfx59rOfRv/ [couverture ok]
+2026-12-03 19:33:54  couverture best-7715093772593384743 : couverture TikTok
+2026-12-03 19:34:37  FACEBOOK best best-7715093772593384743 → https://www.facebook.com/reel/1671802984677436/ (published) [couverture ok]
+2026-12-03 19:37:37  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)

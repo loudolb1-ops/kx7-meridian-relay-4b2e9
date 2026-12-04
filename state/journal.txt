@@ -1,6 +1,3 @@
-2026-11-18 01:45:53  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-18 02:08:24  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-18 02:12:06  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-18 02:25:39  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-18 06:47:19  Facebook : plus de programmation à l'avance (3 nov.) — publié au créneau, la même vidéo qu'Insta
 2026-11-18 06:47:27  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-04 19:31:04  Instagram : rien à publier (ni repost ni quiz)
 2026-12-04 19:31:34  couverture best-7713516187291847969 : couverture TikTok
 2026-12-04 19:32:14  FACEBOOK best best-7713516187291847969 → https://www.facebook.com/reel/1005041608858436/ (published) [couverture ok]
+2026-12-04 20:30:49  Instagram : rien à publier (ni repost ni quiz)
+2026-12-04 20:31:59  couverture best-7697061324861263126 : couverture TikTok
+2026-12-04 20:32:42  FACEBOOK best best-7697061324861263126 → https://www.facebook.com/reel/1519191063357663/ (published) [couverture ok]

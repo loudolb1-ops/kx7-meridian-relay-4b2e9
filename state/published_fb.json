@@ -4528,5 +4528,18 @@
   "state": "published",
   "cover": "ok",
   "permalink": "https://www.facebook.com/reel/1136434342520003/"
+ },
+ {
+  "key": "sp-D9D2F2B3A0D14134!s3b15dea698734c01898cc56c690e2b18",
+  "kind": "spouf",
+  "cid": "sp:D9D2F2B3A0D14134!s3b15dea698734c01898cc56c690e2b18",
+  "title": "Le prof qui prouve que 1 = 2 (cycle 2)",
+  "slot": "2026-12-05 19:30",
+  "account": null,
+  "video_id": "4592155087769007",
+  "at": "2026-12-05 19:31:54",
+  "state": "published",
+  "cover": "ok",
+  "permalink": "https://www.facebook.com/reel/4592155087769007/"
  }
 ]

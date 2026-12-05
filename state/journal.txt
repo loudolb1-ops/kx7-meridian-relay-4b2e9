@@ -1,6 +1,3 @@
-2026-11-18 09:12:28  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-18 09:19:22  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-18 09:26:46  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-18 10:31:02  couverture best-7709434492208811297 : couverture TikTok
 2026-11-18 10:31:40  FACEBOOK best best-7709434492208811297 → https://www.facebook.com/reel/1688121206018904/ (published) [couverture ok]
 2026-11-18 10:33:37  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-05 08:00:46  Instagram : rien à publier (ni repost ni quiz)
 2026-12-05 08:01:35  couverture best-7703614427064487201 : couverture TikTok
 2026-12-05 08:02:07  FACEBOOK best best-7703614427064487201 → https://www.facebook.com/reel/1833549277853194/ (published) [couverture ok]
+2026-12-05 10:30:37  Instagram : rien à publier (ni repost ni quiz)
+2026-12-05 10:30:45  couverture sp-D9D2F2B3A0D14134!sdfff80cb541747278e2034cabc096c87 : 98 - Cantor a mesuré l'infini (court) - miniature.png
+2026-12-05 10:31:19  FACEBOOK spouf sp-D9D2F2B3A0D14134!sdfff80cb541747278e2034cabc096c87 → https://www.facebook.com/reel/4476349102677375/ (published) [couverture ok]

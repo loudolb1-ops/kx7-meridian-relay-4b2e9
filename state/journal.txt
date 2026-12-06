@@ -1,6 +1,3 @@
-2026-11-19 06:29:04  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-19 06:32:40  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-19 06:37:32  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 06:48:54  Facebook : plus de programmation à l'avance (3 nov.) — publié au créneau, la même vidéo qu'Insta
 2026-11-19 06:49:01  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 06:53:42  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-06 19:30:50  Instagram : rien à publier (ni repost ni quiz)
 2026-12-06 19:30:58  couverture sp-D9D2F2B3A0D14134!s8a45fcd25af14e2792919f3874812faf : aucune
 2026-12-06 19:31:42  FACEBOOK spouf sp-D9D2F2B3A0D14134!s8a45fcd25af14e2792919f3874812faf → https://www.facebook.com/reel/1177738961374138/ (published)
+2026-12-06 20:30:46  Instagram : rien à publier (ni repost ni quiz)
+2026-12-06 20:30:53  couverture sp-D9D2F2B3A0D14134!scf7074e4c0c74928aad9e49a27baf1e8 : aucune
+2026-12-06 20:31:36  FACEBOOK spouf sp-D9D2F2B3A0D14134!scf7074e4c0c74928aad9e49a27baf1e8 → https://www.facebook.com/reel/1140433925571634/ (published)

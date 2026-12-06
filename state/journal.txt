@@ -1,4 +1,3 @@
-2026-11-19 04:00:03  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 04:07:47  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 04:23:21  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 04:27:06  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +797,4 @@
 2026-12-06 12:30:51  Instagram : rien à publier (ni repost ni quiz)
 2026-12-06 12:30:58  couverture sp-D9D2F2B3A0D14134!seb6fb5b918484595904534795e8be3e8 : 25 - Tout résoudre grâce aux maths - miniature.png
 2026-12-06 12:31:46  FACEBOOK spouf sp-D9D2F2B3A0D14134!seb6fb5b918484595904534795e8be3e8 → https://www.facebook.com/reel/1880687040015099/ (published) [couverture ok]
+2026-12-06 13:42:41  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)

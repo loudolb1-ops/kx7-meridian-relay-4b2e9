@@ -1,6 +1,3 @@
-2026-11-19 08:07:23  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-19 08:41:42  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-19 08:50:56  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 08:55:25  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 09:02:35  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 09:09:26  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-07 11:23:19  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-12-07 11:47:59  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-12-07 11:53:05  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
+2026-12-07 12:31:26  Instagram : rien à publier (ni repost ni quiz)
+2026-12-07 12:31:34  couverture sp-D9D2F2B3A0D14134!sa2a8093e87b84048b5a84fa2d73481f1 : 51 - Tetris peut-il durer à l'infini (Pascal et Colomb) - miniature.png
+2026-12-07 12:32:30  FACEBOOK spouf sp-D9D2F2B3A0D14134!sa2a8093e87b84048b5a84fa2d73481f1 → https://www.facebook.com/reel/1942639243762430/ (published) [couverture ok]

@@ -1,4 +1,3 @@
-2026-11-19 16:01:17  Planning Insta : 5 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 16:20:39  Planning Insta : 5 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 16:46:40  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-19 16:50:56  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +797,4 @@
 2026-12-08 15:33:35  couverture best-7716639859393203489 : couverture TikTok
 2026-12-08 15:34:20  FACEBOOK best best-7716639859393203489 → https://www.facebook.com/reel/29429829416667435/ (published) [couverture ok]
 2026-12-08 15:37:46  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
+2026-12-08 16:36:51  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)

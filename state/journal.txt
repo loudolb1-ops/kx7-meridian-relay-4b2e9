@@ -1,6 +1,3 @@
-2026-11-20 05:19:22  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-20 05:24:54  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-20 05:34:40  Planning Insta : 8 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-20 05:37:54  Planning Insta : 8 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-20 05:46:25  Planning Insta : 8 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-20 06:01:59  Planning Insta : 8 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-09 17:30:55  Instagram : rien à publier (ni repost ni quiz)
 2026-12-09 17:31:03  couverture sp-D9D2F2B3A0D14134!sc994110463954d2f8e81e9afd12bb63a : 65 - L'hôtel infini déjà plein (Pascal et Colomb) - miniature.png
 2026-12-09 17:31:48  FACEBOOK spouf sp-D9D2F2B3A0D14134!sc994110463954d2f8e81e9afd12bb63a → https://www.facebook.com/reel/1814578132930157/ (published) [couverture ok]
+2026-12-09 19:32:31  Instagram : rien à publier (ni repost ni quiz)
+2026-12-09 19:32:40  couverture sp-D9D2F2B3A0D14134!sd09966123dbd4e98b326bd4a5f17e101 : 62 - 4 couleurs pour la carte de France (Descartes et Louis XIV) - miniature.png
+2026-12-09 19:33:24  FACEBOOK spouf sp-D9D2F2B3A0D14134!sd09966123dbd4e98b326bd4a5f17e101 → https://www.facebook.com/reel/1147467068197214/ (published) [couverture ok]

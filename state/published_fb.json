@@ -5042,5 +5042,18 @@
   "state": "published",
   "cover": "ok",
   "permalink": "https://www.facebook.com/reel/1866446417820087/"
+ },
+ {
+  "key": "sp-D9D2F2B3A0D14134!se57815832a124b6ea27b14811d3e48ea",
+  "kind": "spouf",
+  "cid": "sp:D9D2F2B3A0D14134!se57815832a124b6ea27b14811d3e48ea",
+  "title": "Les chaussettes dans le noir (Descartes et César)",
+  "slot": "2026-12-10 19:30",
+  "account": null,
+  "video_id": "1678187117176913",
+  "at": "2026-12-10 19:31:23",
+  "state": "published",
+  "cover": "ok",
+  "permalink": "https://www.facebook.com/reel/1678187117176913/"
  }
 ]

@@ -5081,5 +5081,18 @@
   "state": "published",
   "cover": "ok",
   "permalink": "https://www.facebook.com/reel/1642038254337256/"
+ },
+ {
+  "key": "sp-D9D2F2B3A0D14134!sf3aa45c72d8942dabf3c1968df00fd18",
+  "kind": "spouf",
+  "cid": "sp:D9D2F2B3A0D14134!sf3aa45c72d8942dabf3c1968df00fd18",
+  "title": "Le nénuphar qui double (Archimède et Cléopâtre)",
+  "slot": "2026-12-11 08:00",
+  "account": null,
+  "video_id": "995432069970491",
+  "at": "2026-12-11 08:00:52",
+  "state": "published",
+  "cover": "ok",
+  "permalink": "https://www.facebook.com/reel/995432069970491/"
  }
 ]

@@ -1,6 +1,3 @@
-2026-11-20 22:45:18  Planning Insta : 4 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-20 22:50:37  Planning Insta : 4 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-20 22:53:51  Planning Insta : 4 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-20 23:10:52  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-20 23:16:38  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-20 23:20:06  Planning Insta : 6 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-11 20:30:58  Instagram : rien à publier (ni repost ni quiz)
 2026-12-11 20:31:09  couverture sp-D9D2F2B3A0D14134!s2142f050dfca4aa29338eca4c3b6c528 : 17 - Courir ou marcher sous la pluie (Archimède et Napoléon) - miniature.png
 2026-12-11 20:31:53  FACEBOOK spouf sp-D9D2F2B3A0D14134!s2142f050dfca4aa29338eca4c3b6c528 → https://www.facebook.com/reel/2939761469721732/ (published) [couverture ok]
+2026-12-11 22:30:43  Instagram : rien à publier (ni repost ni quiz)
+2026-12-11 22:30:51  couverture sp-D9D2F2B3A0D14134!sd41097070c35452b8c84693768bfe077 : 11 - Combien de rayons dans une pizza (Archimède et Colomb) - miniature.png
+2026-12-11 22:31:36  FACEBOOK spouf sp-D9D2F2B3A0D14134!sd41097070c35452b8c84693768bfe077 → https://www.facebook.com/reel/1686275072879086/ (published) [couverture ok]

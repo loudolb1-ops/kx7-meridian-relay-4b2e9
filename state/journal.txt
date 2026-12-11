@@ -1,6 +1,3 @@
-2026-11-20 19:58:06  Planning Insta : 5 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-20 20:31:05  couverture 20261119-0119-niveau-relatifs : quiz
-2026-11-20 20:32:29  PUBLIÉE Instagram quiz 20261119-0119-niveau-relatifs → https://www.instagram.com/reel/Df-aXr8GZiR/ [couverture ok]
 2026-11-20 20:33:23  couverture best-7710269894876548384 : couverture TikTok
 2026-11-20 20:34:07  FACEBOOK best best-7710269894876548384 → https://www.facebook.com/reel/4814249248894323/ (published) [couverture ok]
 2026-11-20 20:36:09  Planning Insta : 4 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-11 08:00:34  Instagram : rien à publier (ni repost ni quiz)
 2026-12-11 08:00:41  couverture sp-D9D2F2B3A0D14134!sf3aa45c72d8942dabf3c1968df00fd18 : 44 - Le nénuphar qui double (Archimède et Cléopâtre) - miniature.png
 2026-12-11 08:01:23  FACEBOOK spouf sp-D9D2F2B3A0D14134!sf3aa45c72d8942dabf3c1968df00fd18 → https://www.facebook.com/reel/995432069970491/ (published) [couverture ok]
+2026-12-11 10:30:46  Instagram : rien à publier (ni repost ni quiz)
+2026-12-11 10:30:56  couverture sp-D9D2F2B3A0D14134!s879e207a59bc4cc2b9618af389a65d0c : 43 - 9 points en 4 traits (Vinci et César) - miniature.png
+2026-12-11 10:31:49  FACEBOOK spouf sp-D9D2F2B3A0D14134!s879e207a59bc4cc2b9618af389a65d0c → https://www.facebook.com/reel/1106798662409250/ (published) [couverture ok]

@@ -1,0 +1,40 @@
+name: decouverte-insta
+# Lecture des posts publics d'autres comptes Instagram (business discovery, jeton de Page d'AXIOM) pour la veille de
+# Claude (carrousels, reels). Lancé seulement à la main (gh workflow run) ; ne publie rien, ne touche pas au robot.
+on:
+  workflow_dispatch:
+    inputs:
+      comptes:
+        description: "noms Instagram séparés par des espaces"
+        required: true
+        type: string
+      n:
+        description: "posts par compte (100 au plus)"
+        default: "30"
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: decouverte
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: lecture
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          COMPTES: ${{ inputs.comptes }}
+          N: ${{ inputs.n }}
+        run: python robot/decouverte.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: decouverte
+          path: decouverte/
+          retention-days: 3

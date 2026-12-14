@@ -1,8 +1,3 @@
-2026-11-21 17:33:02  PUBLIÉE Instagram quiz 20261120-0128-niveau-pythagore → https://www.instagram.com/reel/DgAql_-kmJE/ [couverture ok]
-2026-11-21 17:33:33  couverture best-7710578621240315169 : couverture TikTok
-2026-11-21 17:34:15  FACEBOOK best best-7710578621240315169 → https://www.facebook.com/reel/1776223503456378/ (published) [couverture ok]
-2026-11-21 17:37:30  Planning Insta : 2 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-21 19:31:27  couverture best-7710609622515698977 : couverture TikTok
 2026-11-21 19:32:10  FACEBOOK best best-7710609622515698977 → https://www.facebook.com/reel/2192845754773614/ (published) [couverture ok]
 2026-11-21 19:35:38  Planning Insta : 2 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-21 20:30:43  couverture 20261120-0127-niveau-decimaux : quiz
@@ -798,3 +793,8 @@
 2026-12-14 19:30:43  Instagram : rien à publier (ni repost ni quiz)
 2026-12-14 19:31:37  couverture best-7719175778985839905 : couverture TikTok
 2026-12-14 19:32:17  FACEBOOK best best-7719175778985839905 → https://www.facebook.com/reel/1889467192083580/ (published) [couverture ok]
+2026-12-14 20:30:51  couverture 20261215-v2-18-deux-calculettes : quiz
+2026-12-14 20:31:57  PUBLIÉE Instagram quiz 20261215-v2-18-deux-calculettes → https://www.instagram.com/reel/Dg8Nbnzo_vn/ [couverture ok]
+2026-12-14 20:32:01  couverture best-7719206605564218663 : couverture TikTok
+2026-12-14 20:32:31  FACEBOOK best best-7719206605564218663 → https://www.facebook.com/reel/30725720360350112/ (published) [couverture ok]
+2026-12-14 20:35:44  Planning Insta : 2 créneau(x) prévu(s) sur 56 (7 jours)

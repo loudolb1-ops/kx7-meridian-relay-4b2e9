@@ -1,4 +1,17 @@
 {
- "made": "2026-12-14 19:00:02",
- "slots": {}
+ "made": "2026-12-14 20:35:43",
+ "slots": {
+  "2026-12-14 22:30": {
+   "kind": "quiz",
+   "cat": "quiz",
+   "key": "20261215-v2-19-milliardaire-au-bar",
+   "title": "20261215-v2-19-milliardaire-au-bar"
+  },
+  "2026-12-15 08:00": {
+   "kind": "quiz",
+   "cat": "quiz",
+   "key": "20261215-v2-20-soldes-qui-mentent",
+   "title": "20261215-v2-20-soldes-qui-mentent"
+  }
+ }
 }

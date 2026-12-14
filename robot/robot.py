@@ -22,6 +22,7 @@ Chaque créneau (08:00, 12:30, 17:30, 20:30, heure de Paris) :
 python robot/robot.py slot     sert le créneau  [--force : même déjà servi]  [--dry : envoie à blanc, ne publie rien]
 python robot/robot.py track    relevé TikTok seul
 python robot/robot.py fbplan   programme Facebook 7 jours à l'avance (aussi après le rapport du matin)  [--dry]
+python robot/robot.py carrousel   carrousels AXIOM dus (robot/carrousels.py)  [--dry [--id <id>] : à blanc, sans media_publish]
 python robot/robot.py status   état (aussi écrit dans OneDrive : « _robot Insta (ne pas toucher)/État.txt »)
 
 L'état vit dans state/*.json, que le workflow committe après chaque passage. Les quiz sont fabriqués par le PC (quand
@@ -38,6 +39,7 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import carrousels  # noqa: E402
 import covers  # noqa: E402
 import fingerprint as fpr  # noqa: E402
 import meta  # noqa: E402
@@ -1142,6 +1144,14 @@ def cmd_slot():
         raise SystemExit(1)  # GitHub prévient Lou par e-mail : rien n'est parti alors qu'il y avait de quoi
 
 
+def cmd_carrousel():
+    """Carrousels AXIOM (robot/carrousels.py, Lou 14/12/2026) : à blanc = conteneurs créés pour le prochain (ou --id),
+    sans /media_publish ; sinon les carrousels dus."""
+    only = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
+    n = carrousels.serve(DRY, log, only=only)
+    print(f"carrousels : {n} {'essayé(s) à blanc' if DRY else 'publié(s)'}")
+
+
 def main():
     renomme.applique()   # avant toute lecture de l'état
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
@@ -1159,6 +1169,8 @@ def main():
         write_status()
     elif cmd == "fbshift":
         cmd_fbshift()
+    elif cmd == "carrousel":
+        cmd_carrousel()
     else:
         print(status_text())
 

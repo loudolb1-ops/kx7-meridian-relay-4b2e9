@@ -78,6 +78,32 @@ def instagram(video_url: str, caption: str, thumb_ms: int | None = None, dry: bo
     return rec
 
 
+def instagram_carousel(image_urls: list[str], caption: str, dry: bool = False) -> dict:
+    """Carrousel d'images (Lou, 14/12/2026 : carrousels AXIOM) : un conteneur par image (is_carousel_item), puis le
+    conteneur CAROUSEL (children, caption), puis /media_publish. dry=True : tout est créé et traité par Instagram mais
+    rien n'est publié (les conteneurs expirent seuls). JPEG, 2 à 10 images, toutes au format de la 1re (4:5)."""
+    tok, uid = _env("IG_TOKEN"), _env("IG_USER_ID")
+    if not 2 <= len(image_urls) <= 10:
+        raise RuntimeError(f"un carrousel Instagram = 2 à 10 images (ici {len(image_urls)})")
+    kids = [_ig_container(tok, uid, {"image_url": u, "is_carousel_item": "true", "access_token": tok})[0]
+            for u in image_urls]
+    cid, status = _ig_container(tok, uid, {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption,
+                                           "access_token": tok})
+    if dry:
+        return {"dry_run": True, "container": cid, "children": len(kids), "status": status}
+    p = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
+    if not p.ok:
+        raise RuntimeError(f"publication refusée : {p.status_code} {p.text[:500]}")
+    mid = p.json()["id"]
+    rec = {"media_id": mid, "permalink": None, "images": len(kids), "at": datetime.now(PARIS).strftime("%Y-%m-%d %H:%M:%S")}
+    try:  # publié : plus rien ne doit lever d'erreur (sinon le passage suivant le reposterait)
+        rec["permalink"] = requests.get(f"{GRAPH}/{mid}", params={"fields": "permalink", "access_token": tok},
+                                        timeout=30).json().get("permalink")
+    except Exception:  # noqa: BLE001
+        pass
+    return rec
+
+
 def _ig_container(tok: str, uid: str, data: dict) -> tuple[str, str]:
     """Conteneur créé et traité par Instagram (FINISHED) : (id, état)."""
     r = requests.post(f"{GRAPH}/{uid}/media", data=data, timeout=60)

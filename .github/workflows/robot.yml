@@ -23,7 +23,7 @@ on:
         description: "slot = créneau normal ; --force = même déjà servi ; --dry = à blanc (rien publié)"
         type: choice
         default: slot
-        options: [slot, "slot --force", "slot --force --dry", track, status, report, meta, vues, igplan, fbplan, "fbplan --dry", fbshift, "fbshift --dry"]
+        options: [slot, "slot --force", "slot --force --dry", track, status, report, meta, vues, igplan, fbplan, "fbplan --dry", fbshift, "fbshift --dry", carrousel, "carrousel --dry"]
 permissions:
   contents: write
 concurrency:

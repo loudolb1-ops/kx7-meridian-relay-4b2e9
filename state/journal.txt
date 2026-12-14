@@ -1,4 +1,3 @@
-2026-11-21 12:10:25  Planning Insta : 5 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-21 12:20:42  Planning Insta : 5 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-21 12:32:08  Planning Insta : 5 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-21 12:33:00  couverture 20261119-0124-niveau-proportionnalite : quiz
@@ -798,3 +797,4 @@
 2026-12-14 12:32:18  Instagram : rien à publier (ni repost ni quiz)
 2026-12-14 12:32:21  couverture best-7719113520322809127 : couverture TikTok
 2026-12-14 12:32:51  FACEBOOK best best-7719113520322809127 → https://www.facebook.com/reel/1206495672046780/ (published) [couverture ok]
+2026-12-14 12:46:41  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)

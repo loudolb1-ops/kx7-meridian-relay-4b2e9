@@ -1122,6 +1122,13 @@ def write_status():
 # ------------------------------------------------------------------ commandes
 
 def cmd_slot():
+    # Carrousels AXIOM (Lou, 14/12/2026 : « automatiser le process ») : ceux dont l'heure tombe maintenant (réveils QStash
+    # 13:30 et 19:00), publiés AVANT et INDÉPENDAMMENT des vidéos ; une panne ici ne bloque jamais le créneau vidéo.
+    if not DRY:
+        try:
+            carrousels.serve(False, log)
+        except Exception as ex:  # noqa: BLE001
+            log(f"carrousels : passage en échec ({str(ex)[:200]})")
     s = slots.due()
     if not s and "--force" in sys.argv:
         s = slots.current() or now()

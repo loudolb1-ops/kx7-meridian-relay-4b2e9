@@ -85,10 +85,11 @@ def instagram_carousel(image_urls: list[str], caption: str, dry: bool = False) -
     tok, uid = _env("IG_TOKEN"), _env("IG_USER_ID")
     if not 2 <= len(image_urls) <= 10:
         raise RuntimeError(f"un carrousel Instagram = 2 à 10 images (ici {len(image_urls)})")
-    kids = [_ig_container(tok, uid, {"image_url": u, "is_carousel_item": "true", "access_token": tok})[0]
+    # une image est traitée en quelques secondes : on relit son état toutes les 2 s (pas 10 comme une vidéo)
+    kids = [_ig_container(tok, uid, {"image_url": u, "is_carousel_item": "true", "access_token": tok}, pause=2)[0]
             for u in image_urls]
     cid, status = _ig_container(tok, uid, {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption,
-                                           "access_token": tok})
+                                           "access_token": tok}, pause=3)
     if dry:
         return {"dry_run": True, "container": cid, "children": len(kids), "status": status}
     p = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
@@ -104,7 +105,7 @@ def instagram_carousel(image_urls: list[str], caption: str, dry: bool = False) -
     return rec
 
 
-def _ig_container(tok: str, uid: str, data: dict) -> tuple[str, str]:
+def _ig_container(tok: str, uid: str, data: dict, pause: int = 10) -> tuple[str, str]:
     """Conteneur créé et traité par Instagram (FINISHED) : (id, état)."""
     r = requests.post(f"{GRAPH}/{uid}/media", data=data, timeout=60)
     _token_ok(r)
@@ -122,7 +123,7 @@ def _ig_container(tok: str, uid: str, data: dict) -> tuple[str, str]:
             break
         if status in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"traitement Instagram en échec : {s.text[:500]}")
-        time.sleep(10)
+        time.sleep(pause)
     else:
         raise RuntimeError(f"traitement trop long (dernier état {status})")
     return cid, status

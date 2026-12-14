@@ -343,13 +343,17 @@ def instagram(db: dict, robot: dict):
         v.update(url=m.get("permalink"), t=clean(m.get("caption") or ""), kind=m.get("media_type"),
                  thumb_src=v.get("thumb_src") or m.get("thumbnail_url") or m.get("media_url"))
         views = shares = saves = None
-        if insights and m.get("media_type") == "VIDEO" and time.time() - at < FRESH_DAYS * 86400:
+        # 14/12/2026 : les carrousels AXIOM aussi (étape 0 de leur prod : vues, portée, enregistrements, partages)
+        car = m.get("media_type") == "CAROUSEL_ALBUM"
+        if insights and (m.get("media_type") == "VIDEO" or car) and time.time() - at < FRESH_DAYS * 86400:
             r = requests.get(f"{GRAPH}/{m['id']}/insights", timeout=30,
-                             params={"metric": "views,shares,saved", "access_token": tok})
+                             params={"metric": "views,shares,saved" + (",reach" if car else ""), "access_token": tok})
             if r.ok:
                 vals = {x["name"]: (x.get("values") or [{}])[0].get("value") for x in r.json().get("data", [])}
                 views, shares, saves = vals.get("views"), vals.get("shares"), vals.get("saved")
-            elif "permission" in r.text:
+                if car and vals.get("reach") is not None:
+                    v["reach"] = vals["reach"]
+            elif "permission" in r.text and not car:   # un refus sur un carrousel ne coupe pas les vidéos
                 insights = False  # le jeton n'a pas instagram_manage_insights : vues indisponibles
         old = v.get("snaps", {}).get(today()) or [None] * 5
         snap(v, [views if views is not None else old[0], m.get("like_count"), m.get("comments_count"),

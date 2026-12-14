@@ -1,8 +1,3 @@
-2026-11-21 20:37:49  Planning Insta : 1 créneau(x) prévu(s) sur 42 (7 jours)
-2026-11-21 22:31:13  couverture 20261120-0129-niveau-equations : quiz
-2026-11-21 22:33:07  PUBLIÉE Instagram quiz 20261120-0129-niveau-equations → https://www.instagram.com/reel/DgBM-q5FLId/ [couverture ok]
-2026-11-21 22:33:51  couverture best-7710702556447558945 : couverture TikTok
-2026-11-21 22:34:32  FACEBOOK best best-7710702556447558945 → https://www.facebook.com/reel/1837550287510907/ (published) [couverture ok]
 2026-11-21 22:36:54  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-22 07:02:20  Facebook : plus de programmation à l'avance (3 nov.) — publié au créneau, la même vidéo qu'Insta
 2026-11-22 07:02:28  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +793,8 @@
 2026-12-14 22:29:39  (à blanc) Instagram accepterait le carrousel C_enigme_tablette_v2 prévu 15/12 19:00 : {'dry_run': True, 'container': '18119782850120146', 'children': 10, 'status': 'FINISHED'}
 2026-12-14 22:31:19  (à blanc) Instagram accepterait le carrousel E_miroir_reviser prévu 16/12 13:30 : {'dry_run': True, 'container': '18119783219120146', 'children': 8, 'status': 'FINISHED'}
 2026-12-14 22:32:48  (à blanc) Instagram accepterait le carrousel F_enigme_echiquier prévu 16/12 19:00 : {'dry_run': True, 'container': '18119783600120146', 'children': 9, 'status': 'FINISHED'}
+2026-12-14 22:51:37  couverture 20261215-v2-19-milliardaire-au-bar : quiz
+2026-12-14 22:52:51  PUBLIÉE Instagram quiz 20261215-v2-19-milliardaire-au-bar → https://www.instagram.com/reel/Dg8di8rumvH/ [couverture ok]
+2026-12-14 22:53:39  couverture best-7719237272121511201 : couverture TikTok
+2026-12-14 22:54:29  FACEBOOK best best-7719237272121511201 → https://www.facebook.com/reel/1512096864257978/ (published) [couverture ok]
+2026-12-14 22:57:51  Planning Insta : 4 créneau(x) prévu(s) sur 56 (7 jours)

@@ -15,7 +15,7 @@ figé) ne changent pas : les carrousels ont leur registre à eux.
 
 python robot/robot.py carrousel            publie les carrousels dus (comme le fait le mode slot)
 python robot/robot.py carrousel --dry      essai à blanc : conteneurs créés pour le PROCHAIN carrousel, SANS /media_publish
-python robot/robot.py carrousel --dry --id <id>   même chose pour ce carrousel-là
+python robot/robot.py carrousel --dry --id <id>   même chose pour ce carrousel-là (--tous : tous ceux à venir)
 """
 from __future__ import annotations
 
@@ -89,20 +89,21 @@ def publish(f: dict, dry: bool, log) -> dict:
     return meta.instagram_carousel(urls, cap[:2200], dry=dry)
 
 
-def serve(dry: bool, log, now: datetime | None = None, only: str | None = None) -> int:
+def serve(dry: bool, log, now: datetime | None = None, only: str | None = None, tous: bool = False) -> int:
     """Publie ce qui est dû (ou, à blanc, le carrousel demandé / le prochain). Renvoie le nombre publié (ou essayé à blanc)."""
     now = now or datetime.now(TZ)
     done = {r.get("key") for r in published()}
     fs = folders()
     if dry:
-        pick = [f for f in fs if f["id"] == only] if only else [f for f in fs if f["id"] not in done and f["at"] >= now - timedelta(minutes=LATE_MIN)][:1]
+        avenir = [f for f in fs if f["id"] not in done and f["at"] >= now - timedelta(minutes=LATE_MIN)]
+        pick = [f for f in fs if f["id"] == only] if only else (avenir if tous else avenir[:1])
         if not pick:
             log("(à blanc) carrousels : aucun dossier à essayer" + (f" (id {only} introuvable)" if only else ""))
             return 0
-        f = pick[0]
-        res = publish(f, True, log)
-        log(f"(à blanc) Instagram accepterait le carrousel {f['id']} prévu {f['at']:%d/%m %H:%M} : {res}")
-        return 1
+        for f in pick:
+            res = publish(f, True, log)
+            log(f"(à blanc) Instagram accepterait le carrousel {f['id']} prévu {f['at']:%d/%m %H:%M} : {res}")
+        return len(pick)
     n = 0
     for f in fs:
         if f["id"] in done:

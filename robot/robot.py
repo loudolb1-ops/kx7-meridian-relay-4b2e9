@@ -1148,7 +1148,7 @@ def cmd_carrousel():
     """Carrousels AXIOM (robot/carrousels.py, Lou 14/12/2026) : à blanc = conteneurs créés pour le prochain (ou --id),
     sans /media_publish ; sinon les carrousels dus."""
     only = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
-    n = carrousels.serve(DRY, log, only=only)
+    n = carrousels.serve(DRY, log, only=only, tous="--tous" in sys.argv)
     print(f"carrousels : {n} {'essayé(s) à blanc' if DRY else 'publié(s)'}")
 
 

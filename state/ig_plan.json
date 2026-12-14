@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14 20:35:43",
+ "made": "2026-12-14 21:55:43",
  "slots": {
   "2026-12-14 22:30": {
    "kind": "quiz",
@@ -12,6 +12,24 @@
    "cat": "quiz",
    "key": "20261215-v2-20-soldes-qui-mentent",
    "title": "20261215-v2-20-soldes-qui-mentent"
+  },
+  "2026-12-15 10:30": {
+   "kind": "quiz",
+   "cat": "quiz",
+   "key": "20261216-v2-21-trois-oeufs",
+   "title": "20261216-v2-21-trois-oeufs"
+  },
+  "2026-12-15 12:30": {
+   "kind": "quiz",
+   "cat": "quiz",
+   "key": "20261216-v2-22-pizza-de-40",
+   "title": "20261216-v2-22-pizza-de-40"
+  },
+  "2026-12-15 15:30": {
+   "kind": "quiz",
+   "cat": "quiz",
+   "key": "20261216-v2-23-trois-portes",
+   "title": "20261216-v2-23-trois-portes"
   }
  }
 }

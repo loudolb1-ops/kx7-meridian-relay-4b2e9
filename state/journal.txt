@@ -1,6 +1,3 @@
-2026-11-23 15:31:47  FACEBOOK best best-7710949698911161633 → https://www.facebook.com/reel/1457802829163099/ (published) [couverture ok]
-2026-11-23 17:30:56  Instagram : rien à publier (ni repost ni quiz)
-2026-11-23 17:31:56  couverture best-7710702482422467872 : couverture TikTok
 2026-11-23 17:32:40  FACEBOOK best best-7710702482422467872 → https://www.facebook.com/reel/1138900848996646/ (published) [couverture ok]
 2026-11-23 19:31:34  couverture best-7710516725283818784 : couverture TikTok
 2026-11-23 19:32:19  FACEBOOK best best-7710516725283818784 → https://www.facebook.com/reel/4110715262569357/ (published) [couverture ok]
@@ -798,3 +795,6 @@
 2026-12-16 19:30:42  Instagram : rien à publier (ni repost ni quiz)
 2026-12-16 19:31:18  couverture best-7719917932981095719 : couverture TikTok
 2026-12-16 19:32:01  FACEBOOK best best-7719917932981095719 → https://www.facebook.com/reel/1185108221118924/ (published) [couverture ok]
+2026-12-16 20:30:54  Instagram : rien à publier (ni repost ni quiz)
+2026-12-16 20:31:28  couverture best-7719886679753919777 : couverture TikTok
+2026-12-16 20:32:09  FACEBOOK best best-7719886679753919777 → https://www.facebook.com/reel/2566901173799732/ (published) [couverture ok]

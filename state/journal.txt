@@ -1,5 +1,3 @@
-2026-11-24 12:31:39  couverture best-7711475481354210593 : couverture TikTok
-2026-11-24 12:32:21  FACEBOOK best best-7711475481354210593 → https://www.facebook.com/reel/1620901159282232/ (published) [couverture ok]
 2026-11-24 15:31:15  Instagram : rien à publier (ni repost ni quiz)
 2026-11-24 15:31:21  couverture best-7711444637604449568 : couverture TikTok
 2026-11-24 15:32:00  FACEBOOK best best-7711444637604449568 → https://www.facebook.com/reel/1618157250057855/ (published) [couverture ok]
@@ -798,3 +796,5 @@
 2026-12-17 15:32:06  FACEBOOK best best-7720219063330278689 → https://www.facebook.com/reel/1161900696449406/ (published) [couverture ok]
 2026-12-17 17:30:49  Instagram : rien à publier (ni repost ni quiz)
 2026-12-17 17:30:49  Facebook : rien à publier
+2026-12-17 19:01:58  PUBLIÉ Instagram carrousel H_enigme_noel_49h → https://www.instagram.com/p/DhDxl-_m8Wk/
+2026-12-17 19:06:37  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)

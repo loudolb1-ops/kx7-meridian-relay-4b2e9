@@ -1,6 +1,3 @@
-2026-11-24 22:31:50  couverture best-7711754321624452391 : couverture TikTok
-2026-11-24 22:32:32  FACEBOOK best best-7711754321624452391 → https://www.facebook.com/reel/1456156499963144/ (published) [couverture ok]
-2026-11-25 03:02:08  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-25 03:27:05  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-25 03:31:11  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
 2026-11-25 04:42:32  Planning Insta : 0 créneau(x) prévu(s) sur 42 (7 jours)
@@ -798,3 +795,6 @@
 2026-12-18 08:02:41  couverture best-7720350534753979687 : couverture TikTok
 2026-12-18 08:03:27  FACEBOOK best best-7720350534753979687 → https://www.facebook.com/reel/2285040192359932/ (published) [couverture ok]
 2026-12-18 08:08:00  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
+2026-12-18 10:31:38  Instagram : rien à publier (ni repost ni quiz)
+2026-12-18 10:31:50  couverture sp-D9D2F2B3A0D14134!s39789df841c0436c999582daf36a7bc6 : 141 - La tour Eiffel plus haute en été (Lavoisier et Jules Verne) - miniature.png
+2026-12-18 10:32:32  FACEBOOK spouf sp-D9D2F2B3A0D14134!s39789df841c0436c999582daf36a7bc6 → https://www.facebook.com/reel/1836593614279052/ (published) [couverture ok]

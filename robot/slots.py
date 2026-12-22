@@ -24,7 +24,9 @@ IG = ("08:00", "10:30", "12:30", "15:30", "17:30", "19:30", "20:30", "22:30")
 # des vues tous les jours, pas que du spoof, vraiment tout format confondu axiom + chadsciences + math explique + einstein
 # kombat et einstein labo aussi ») : sa propre file (robot.py fb_top_queue), publiée AU créneau (les posts programmés
 # d'avance ont fait 2 vues en médiane, ceux publiés au créneau 250 à 1 800). Les 6 créneaux d'Insta + 10:30 et 19:30.
-FB = ("08:00", "10:30", "12:30", "15:30", "17:30", "19:30", "20:30", "22:30")
+# 22 déc. 2026 (Lou : « est-ce que ça convertit, si non arrêter ») : Facebook ARRÊTÉ (≈ 230 vues par reprise, aucun essai visible).
+# Pour relancer : remettre FB = ("08:00", "10:30", "12:30", "15:30", "17:30", "19:30", "20:30", "22:30")
+FB: tuple = ()
 FB_ONLY: tuple = ()  # (FB porte déjà ses créneaux à lui)
 SLOTS = tuple(sorted(set(IG) | set(FB) | set(FB_ONLY)))
 # Pause (Lou, 13 oct. ~15:50 : « on met en pause le planning de post […] de tous les comptes, jusqu'à ce que je sache

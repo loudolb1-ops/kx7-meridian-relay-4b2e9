@@ -1,5 +1,3 @@
-2026-11-27 22:31:45  couverture best-7712867124590415137 : couverture TikTok
-2026-11-27 22:32:25  FACEBOOK best best-7712867124590415137 → https://www.facebook.com/reel/2279329836259260/ (published) [couverture ok]
 2026-11-28 03:06:21  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-11-28 03:09:14  Planning Insta : 0 créneau(x) prévu(s) sur 56 (7 jours)
 2026-11-28 03:11:12  Planning Insta : 7 créneau(x) prévu(s) sur 56 (7 jours)
@@ -798,3 +796,5 @@
 2026-12-22 08:00:50  Instagram : rien à publier (ni repost ni quiz)
 2026-12-22 08:01:21  couverture best-7696636700784725280 : 07 - C'est quoi un radian (Archimède et Colomb) - miniature.png
 2026-12-22 08:02:03  FACEBOOK best best-7696636700784725280 → https://www.facebook.com/reel/1191612016753117/ (published) [couverture ok]
+2026-12-22 10:31:08  Instagram : rien à publier (ni repost ni quiz)
+2026-12-22 10:31:08  Facebook : rien à publier
